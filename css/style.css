@@ -1,0 +1,21 @@
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-label {
+    display: block;
+}
+
+.text-input {
+    border: 1px solid #ccc;
+    outline: none;
+    border-radius: 3px;
+    padding: 3px 6px;
+}
+
+.btn {
+    border: none;
+    background-color: orange;
+    padding: 4px 20px;
+    border-radius: 5px;
+}
